@@ -4,6 +4,7 @@ The artwork of the [Koji](https://github.com/koji-language/koji) programming lan
 
 -   [Logo](logo/): a masu filled with koji.
 -   [Ko](mascot/): Koji's mascot, a female koi of the Kohaku variety.
+-   [Palette](palette/): the colors of the artwork.
 
 ## License
 
